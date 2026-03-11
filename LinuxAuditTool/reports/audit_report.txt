@@ -1,0 +1,22 @@
+Linux Security Audit Report
+
+OS: Linux
+Kernel: 6.12.13-amd64
+Hostname: kali
+Time: 2026-03-11 15:52:15.678386
+
+Checks
+Firewall Enabled : PASS
+SSH Root Login Disabled : FAIL
+SSH Password Authentication Disabled : FAIL
+/etc/passwd Permissions : PASS
+/etc/shadow Permissions : PASS
+Risky Services : PASS
+Rootkit Scanner Installed : PASS
+Known Vulnerabilities : WARNING
+System Logging Enabled : PASS
+Encryption Tool Installed : PASS
+Access Control Configured : PASS
+
+Security Score: 80
+System Status: Secure
