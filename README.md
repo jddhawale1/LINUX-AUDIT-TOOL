@@ -55,7 +55,5 @@ Security auditing scripts
 
 The project performs configuration analysis using system commands and compares the results with recommended security practices.
 
----
 
-# Project Structure
 
